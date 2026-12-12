@@ -77,3 +77,5 @@ Cleaning completed: {'raw_count': 8, 'valid_count': 7, 'unique_count': 4, 'remov
 
 **Basem ElSokary** — Backend Developer & Information Systems Specialist  
 GitHub: [github.com/Basem-ELSokary](https://github.com/Basem-ELSokary)
+Portfolio: https://basem-elsokary.github.io
+Basem ELSokary
