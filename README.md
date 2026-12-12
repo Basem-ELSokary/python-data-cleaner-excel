@@ -1,3 +1,4 @@
+![Data Cleaning & Excel Export Pipeline](./backend-api-banner.jpeg)
 # Phone Data Cleaning & Excel Export Tool (`clean_data.py`)
 
 An automated data-cleaning utility built with **Python**, **pandas**, and **openpyxl** to normalize raw phone records, filter invalid entries, remove duplicates, and export structured results to **CSV** and formatted **Excel (`.xlsx`)** files.
