@@ -1,0 +1,9 @@
+﻿raw_entry,source,status
+  +20 010-1234-5678  ,Image_001.jpg,Raw
+01012345678,Image_002.jpg,Raw
+01198765432,Image_003.jpg,Raw
+  012-555-6677,Image_004.jpg,Raw
+011 9876 5432,Image_005.jpg,Raw
+invalid_phone,Image_006.jpg,Raw
+01544332211,Image_007.jpg,Raw
+01012345678,Image_008.jpg,Raw
